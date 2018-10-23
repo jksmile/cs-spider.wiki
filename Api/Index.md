@@ -11,7 +11,7 @@
 
 <table>
     <tr>
-        <td>API</td>
+        <td><b>API</b></td>
         <td colspan=5>http://baidu.com/search</td>
     </tr>
     <tr>
