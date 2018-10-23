@@ -1,3 +1,3 @@
 >首页
 
-API文档
+[API文档](https://github.com/jksmile/cs-spider/wiki/Index)
