@@ -7,7 +7,7 @@
 <table>
     <tr>
         <td>API</td>
-        <td colspan=4>http://baidu.com/search</td>
+        <td colspan=5>http://baidu.com/search</td>
     </tr>
     <tr>
             <td>Req/Resp</td>
