@@ -15,10 +15,10 @@
         <td colspan=5>http://baidu.com/search</td>
     </tr>
     <tr>
-            <td>Req/Resp</td>
-            <td colspan=3>Field</td>
-            <td>Type</td>
-            <td>Todo</td>
+            <td><b>Req/Resp</b></td>
+            <td colspan=3><b>Field</b></td>
+            <td><b>Type</b></td>
+            <td><b>Todo</b></td>
     </tr>
     <tr>
                 <td rowspan=2>Req</td>
