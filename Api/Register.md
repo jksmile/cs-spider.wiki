@@ -13,8 +13,11 @@ Request URL: /api/register/getCaptcha
 
 Request: null
 
-Response: imgStream
-
+Response: {
+            status: 10000,
+            msg: "成功",
+            data: "img stream"
+          }
 </code>
 </pre>
 
@@ -32,7 +35,6 @@ Response: {
             msg: "发送成功"
             data: null
            }
-
 </code>
 </pre>
 
@@ -43,9 +45,10 @@ Response: {
 <pre>
 <code>
 
-Request URL: /api/register/sms
+Request URL: /api/register/index
 
 Request: {
+            token: "afdsfsdfsdf"
             phone: 13012345678,
             imgCode: 4323,
             smsCode: 3232,
@@ -54,11 +57,10 @@ Request: {
           }
 
 Response: {
-            status: 10004,    // 10004表示注册成功
+            status: 10000,    // 10000表示注册成功
             msg: "注册成功"
             data: null
            }
-
 </code>
 </pre>
 
