@@ -11,7 +11,7 @@
 
 Request URL: /api/common/getPlatformType
 
-Request: {mid:1}
+Request: null
 
 Response: {
             status: 10000,

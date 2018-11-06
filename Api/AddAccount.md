@@ -12,11 +12,9 @@
 Request URL: /api/platform/addAccount
 
 Request: {
-            mid: 1,
             platformId: 1,
             account: "xxxx@xx.com",
             pass: "xxxxxxx"
-
          }
 
 Response: {
