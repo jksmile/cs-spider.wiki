@@ -40,8 +40,8 @@ Response: {
             msg: "成功",
             data: {
                 accountId:     1,
-                account:       xjksmile@gmail.com,
-                platformName:  Airbnb,
+                account:       "xjksmile@gmail.com",
+                platformName:  "Airbnb",
                 houseCount:    2,
                 accountStatus: "正常",
                 created:       "2018-09-09"
