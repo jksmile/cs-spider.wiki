@@ -26,7 +26,42 @@ Response: {
 </pre>
 
 
-## 获取账号下房源信息接口
+## 获取所有平台所有账号房源信息接口
+
+<pre>
+<code>
+
+Request URL: /api/platform/getAllHouseList
+
+Request: null
+
+Response: {
+            status: 10000,
+            msg: "成功",
+            data: [
+                   {
+                    accountId:     1,
+                    account:       "xjksmile@gmail.com",
+                    platformName:  "Airbnb",
+                    houseCount:    2,
+                    accountStatus: "正常",
+                    created:       "2018-09-09"
+                   },
+                   {
+                    accountId:     2,
+                    account:       "xxxxx@gmail.com",
+                    platformName:  "小猪短租",
+                    houseCount:    4,
+                    accountStatus: "正常",
+                    created:       "2018-09-09"
+                   }
+            ]
+          }
+</code>
+</pre>
+
+
+## 获取当前账号下房源信息接口
 
 <pre>
 <code>
