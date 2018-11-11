@@ -47,7 +47,7 @@ Response: {
 
 
 
-## 获取所有平台所有账号房源信息接口
+## 获取所有平台账号信息接口
 
 <pre>
 <code>
@@ -105,3 +105,31 @@ Response: {
           }
 </code>
 </pre>
+
+
+## 获取平台账号下房源信息列表接口
+
+<pre>
+<code>
+
+Request URL: /api/platform/getAllHouseListForAccount
+
+Request: { accountId: 1}
+
+Response: {
+            status: 10000,
+            msg: "成功",
+            data: [
+                   {
+                    id:               1,                    // 房源ID
+                    platformHouseId:       29192071,        // 平台房源ID
+                    platformHouseName:     "次卧",
+                    platformHousePic:      "pic_url",       // 图片URL
+                    platformHousePrice:     0,
+                    platformHouseStatus:    0               // 0上线、1下线
+                   }
+                  ]
+          }
+</code>
+</pre>
+
