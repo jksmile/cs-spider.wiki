@@ -1,6 +1,6 @@
 
 
-# 添加账号接口
+# 账号相关接口
 
 
 
@@ -24,6 +24,27 @@ Response: {
           }
 </code>
 </pre>
+
+## 更新账号状态接口
+
+<pre>
+<code>
+
+Request URL: /api/platform/updateAccountStatus
+
+Request: {
+            accountId: 1,
+            status:    0      // 0启用、1禁用
+         }
+
+Response: {
+            status: 10000,
+            msg: "成功",
+            data: null
+          }
+</code>
+</pre>
+
 
 
 ## 获取所有平台所有账号房源信息接口
