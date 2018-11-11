@@ -26,6 +26,7 @@ Response: {
                                        {
                                         id:                 4,
                                         platformHouseName:  "次卧",
+                                        platformHouseUrl:   "xxx",
                                         platformHouseTag:   0
                                        }
                                        ]
