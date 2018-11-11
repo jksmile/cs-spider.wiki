@@ -9,7 +9,7 @@
 <pre>
 <code>
 
-Request URL: /api/house/getHouseList
+Request URL: /api/platformHouse/getHouseList
 
 Request: null
 
