@@ -7,9 +7,9 @@
 <pre>
 <code>
 
-Request URL: /api/register/getCaptcha
+Request Method: GET
 
-Request: null
+Request URL: /api/register/getCaptcha
 
 Response: {
             status: 10000,
@@ -23,6 +23,8 @@ Response: {
 
 <pre>
 <code>
+
+Request Method: POST
 
 Request URL: /api/register/sms
 
@@ -42,6 +44,7 @@ Response: {
 
 <pre>
 <code>
+Request Method: POST
 
 Request URL: /api/register/index
 

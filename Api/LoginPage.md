@@ -9,6 +9,8 @@
 <pre>
 <code>
 
+Request Method: POST
+
 Request URL: /api/login/index
 
 Request:  {
@@ -34,6 +36,7 @@ Response: {
 
 <pre>
 <code>
+Request Method: POST
 
 Request URL: /api/login/logout
 
