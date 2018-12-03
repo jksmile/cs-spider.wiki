@@ -20,10 +20,38 @@ Request: {
 Response: {
             status: 10000,
             msg: "成功",
-            data: 1         // accountId 账号ID
+            data: {
+                    accountId: 1,
+                    needVerify: true
+                  }
           }
 </code>
 </pre>
+
+
+## 验证账号
+
+<pre>
+<code>
+
+Request URL: /api/platform/verifyAccount
+
+Request: {
+            accountId: 1,
+            verifyCode: "1223"
+         }
+
+Response: {
+            status: 10000,
+            msg: "成功",
+            data: null
+          }
+</code>
+</pre>
+
+
+
+
 
 ## 更新账号状态接口
 
