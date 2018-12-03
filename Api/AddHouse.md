@@ -89,35 +89,6 @@ Response: {
 
 
 
-## 获取房源列表接口
-
-<pre>
-<code>
-
-Request URL: /api/house/getHouseList
-
-Request: null
-
-Response: {
-            status: 10000,
-            msg: "成功",
-            data: [
-                   {
-                     id:     1,
-                     name:   "上下铺",
-                     status: 0,                      // 0上线、1下线
-                     bind: [
-                            {
-                             platformId:   1,
-                             platformName: "Airbnb"
-                            }
-                           ]
-                   }
-                  ]
-
-</code>
-</pre>
-
 
 ## 获取房源信息接口
 <pre>

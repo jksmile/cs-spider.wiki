@@ -10,9 +10,9 @@
 <pre>
 <code>
 
-Request URL: /api/platform/getAllHouseList
+Request Method: GET
 
-Request: null
+Request URL: /api/platform/getAllHouseList
 
 Response: {
             status: 10000,
@@ -47,6 +47,8 @@ Response: {
 <pre>
 <code>
 
+Request Method: POST
+
 Request URL: /api/platform/addAccount
 
 Request: {
@@ -69,5 +71,57 @@ Response: {
           }
 </code>
 </pre>
+
+## ■同步账号信息接口
+
+<pre>
+<code>
+
+Request Method: GET
+
+Request URL: /api/platform/syncAccountHouseInfo?accountId=1
+
+Response: {
+            status: 10000,
+            msg: "成功",
+            data: {
+                    accountId: 1,
+                    needVerify: false,      // true [短信验证 | 图片验证]
+                    needSMSVerify: false,   // true [短信验证]
+                    needPicVerify: false,   // true [图片验证]
+                    verifyCodeUrl: null,    // needPicVerify=true, 有值
+                  }
+          }
+</code>
+</pre>
+
+
+## ■获取平台账号下房源列表接口
+
+<pre>
+<code>
+
+Request Method: GET
+
+Request URL: /api/platform/getAllHouseListForAccount?accountId=1
+
+Response: {
+            status: 10000,
+            msg: "成功",
+            data: [
+                   {
+                    id:               1,                    // 房源ID
+                    platformHouseId:       29192071,        // 平台房源ID
+                    platformHouseName:     "次卧",
+                    platformHouseUrl:      "http://xxxxx",  // 页面链接
+                    platformHousePic:      "pic_url",       // 图片URL
+                    platformHousePrice:     0,
+                    platformHouseStatus:    0               // 0上线、1下线
+                   }
+                  ]
+          }
+</code>
+</pre>
+
 
 
