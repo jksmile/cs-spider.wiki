@@ -62,13 +62,23 @@ Response: {
             status: 10000,
             msg: "成功",
             data: {
-                    accountId: 1,
-                    needVerify: false,      // true [短信验证 | 图片验证]
-                    needSMSVerify: false,   // true [短信验证]
-                    needPicVerify: false,   // true [图片验证]
-                    verifyCodeUrl: null,    // needPicVerify=true, 有值
+                    loginSuccess:       true,
+                    accountPwdError:    false,
+                    needVerify:         false,   // true [短信验证 | 图片验证]
+                    needSMSVerify:      false,   // true [短信验证]
+                    needPicVerify:      false,   // true [图片验证]
+                    verifyCodeUrl:      null,    // needPicVerify=true, 有值
                   }
           }
+
+Todo:
+-----------------------
+[status] 10000  登陆绑定成功
+[status] 13002  账号密码错误
+[status] 13028  需要图片验证
+[status] 13029  需要短信验证
+
+
 </code>
 </pre>
 
