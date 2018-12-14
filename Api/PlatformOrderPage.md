@@ -12,7 +12,6 @@ Request URL: /api/common/getOrderStatusList
 
 Request:null
 
-
 Response: {
             "code": 10000,
             "msg": null,
@@ -39,11 +38,38 @@ Response: {
                     ]
 
           }
+
 </code>
 </pre>
 
 
+## ■获取房源列表(带平台房源ID信息)
 
+<pre>
+<code>
+
+Request Method: GET / POST
+
+Request URL: /api/common/getHouseListWithRel
+
+Request:null
+
+Response: {
+            "code": 10000,
+            "msg": null,
+            "data": [
+                     { id:            1,
+                       name:          "上下铺",
+                       targetHouseId: [1032,12323,1231]
+                     },
+                     { id:            2,
+                       name:          "次卧",
+                       targetHouseId: [20922,15423,53231]
+                     }
+                    ]
+          }
+</code>
+</pre>
 
 
 
@@ -58,12 +84,13 @@ Request Method: POST
 Request URL: /api/platformOrder/getOrderList
 
 Request:{
-         pageNum:     1,
-         pageSize:    10,
-         platformId:  1,            //不传或者传0，查所有平台
-         orderStatus: 20,           //不传或者传空，查所有状态
-         checkInDate: "20181212",   //不传或者传空，查所有日期
-         orderDate:   "20181212"    //不传或者传空，查所有日期
+         pageNum:       1,
+         pageSize:      10,
+         platformId:    1,                  //不传或者传0，查所有平台
+         orderStatus:   20,                 //不传或者传空，查所有状态
+         checkInDate:   "20181212",         //不传或者传空，查所有日期
+         orderDate:     "20181212",         //不传或者传空，查所有日期
+         targetHidList: [1032,12323,1231]   //不传，查所有房源，空值表示无关联
         }
 
 
