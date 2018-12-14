@@ -1,6 +1,52 @@
 
 # ☻ 平台订单页面
 
+## ■获取订单状态列表接口
+
+<pre>
+<code>
+
+Request Method: GET / POST
+
+Request URL: /api/common/getOrderStatusList
+
+Request:null
+
+
+Response: {
+            "code": 10000,
+            "msg": null,
+            "data": [
+                     { orderStatus:     10,
+                       orderStatusDesc: "待付款"
+                     },
+                     { orderStatus:     20,
+                       orderStatusDesc: "待确认"
+                     },
+                     { orderStatus:     30,
+                       orderStatusDesc: "待入住"
+                     },
+                     { orderStatus:     40,
+                       orderStatusDesc: "已入住"
+                     },
+                     { orderStatus:     50,
+                       orderStatusDesc: "已完成"
+                     },
+                     { orderStatus:     60,
+                       orderStatusDesc: "已取消"
+                     },
+
+                    ]
+
+          }
+</code>
+</pre>
+
+
+
+
+
+
 
 ## ■获取订单列表接口
 
